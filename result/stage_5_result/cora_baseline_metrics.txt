@@ -1,0 +1,15 @@
+cora: 140 train nodes, 1050 test nodes
+Run: baseline, seed=2, device=cpu
+Layers=2, hidden_dim=32, dropout=0.5, learning_rate=0.01, weight_decay=0.0005, epochs=200
+Training loss: 1.941010 (first epoch), 0.014768 (last epoch)
+
+accuracy             0.772381
+precision_weighted   0.780750
+recall_weighted      0.772381
+f1_weighted          0.770709
+precision_macro      0.780750
+recall_macro         0.772381
+f1_macro             0.770709
+precision_micro      0.772381
+recall_micro         0.772381
+f1_micro             0.772381

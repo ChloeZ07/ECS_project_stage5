@@ -1,0 +1,15 @@
+pubmed: 60 train nodes, 600 test nodes
+Run: baseline, seed=2, device=cpu
+Layers=2, hidden_dim=32, dropout=0.5, learning_rate=0.01, weight_decay=0.0005, epochs=200
+Training loss: 1.100371 (first epoch), 0.049606 (last epoch)
+
+accuracy             0.825000
+precision_weighted   0.830772
+recall_weighted      0.825000
+f1_weighted          0.825075
+precision_macro      0.830772
+recall_macro         0.825000
+f1_macro             0.825075
+precision_micro      0.825000
+recall_micro         0.825000
+f1_micro             0.825000
