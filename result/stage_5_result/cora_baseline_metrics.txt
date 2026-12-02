@@ -1,15 +1,16 @@
 cora: 140 train nodes, 1050 test nodes
-Run: baseline, seed=2, device=cpu
-Layers=2, hidden_dim=32, dropout=0.5, learning_rate=0.01, weight_decay=0.0005, epochs=200
-Training loss: 1.941010 (first epoch), 0.014768 (last epoch)
+Run: baseline, seed=2, device=cuda
+Layers=2, hidden_dim=32, dropout=0.5, learning_rate=0.01, weight_decay=0.0001, epochs=60
+Row-normalized features, feature neighbors=4, feature graph weight=0.2, prediction smoothing=0.0
+Training loss: 1.945682 (first epoch), 0.476442 (last epoch)
 
-accuracy             0.772381
-precision_weighted   0.780750
-recall_weighted      0.772381
-f1_weighted          0.770709
-precision_macro      0.780750
-recall_macro         0.772381
-f1_macro             0.770709
-precision_micro      0.772381
-recall_micro         0.772381
-f1_micro             0.772381
+accuracy             0.799048
+precision_weighted   0.808155
+recall_weighted      0.799048
+f1_weighted          0.799073
+precision_macro      0.808155
+recall_macro         0.799048
+f1_macro             0.799073
+precision_micro      0.799048
+recall_micro         0.799048
+f1_micro             0.799048
